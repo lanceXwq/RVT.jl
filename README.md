@@ -1,3 +1,3 @@
 # RVT
 
-[![Build Status](https://github.com/lancexwq/RVT.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/lancexwq/RVT.jl/actions/workflows/CI.yml?query=branch%3Amain)
+A simple radial variance transform (RVT) implementation in Julia. Here are the [original paper](https://doi.org/10.1364/OE.420670) and the [Python code](https://github.com/SandoghdarLab/rvt).
